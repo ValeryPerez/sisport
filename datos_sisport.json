@@ -1,0 +1,42 @@
+[
+    {
+        "nombres": "VALERIA",
+        "apellidos": "P\u00c9REZ",
+        "cedula": "30793899",
+        "edad": 21,
+        "deporte": "TENIS",
+        "genero": "FEMENINO",
+        "tiene_equipo": true,
+        "en_revision": false
+    },
+    {
+        "nombres": "MARIA",
+        "apellidos": "LOPEZ",
+        "cedula": "31897589",
+        "edad": 19,
+        "deporte": "TENIS",
+        "genero": "FEMENINO",
+        "tiene_equipo": false,
+        "en_revision": false
+    },
+    {
+        "nombres": "CARLOS",
+        "apellidos": "QUIROZ",
+        "cedula": "29003895",
+        "edad": 20,
+        "deporte": "FUTBOL",
+        "genero": "MASCULINO",
+        "tiene_equipo": false,
+        "en_revision": true
+    },
+    {
+        "nombres": "DAVID",
+        "apellidos": "HE",
+        "cedula": "29878633",
+        "edad": 22,
+        "deporte": "FUTBOL",
+        "genero": "MASCULINO",
+        "tiene_equipo": false,
+        "en_revision": true
+    }
+]
